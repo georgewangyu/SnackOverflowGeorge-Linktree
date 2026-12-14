@@ -77,7 +77,7 @@ const sections = [
   },
 ] as const;
 
-export function CompactEditorialHome() {
+export function CompactEditorialHome({ showFotor }: { showFotor: boolean }) {
   return (
     <section className="mx-auto grid w-full max-w-3xl gap-5 overflow-x-clip px-3 py-5 sm:px-4 sm:py-8">
       <header className="linktree-enter rounded-[1.5rem] border border-black/10 bg-white p-5 shadow-sm sm:p-6">
@@ -152,6 +152,18 @@ export function CompactEditorialHome() {
           ↗
         </span>
       </SmartLink>
+
+      {showFotor && (
+        <SmartLink
+          href="https://www.fotor.com/agent/"
+          className="linktree-enter group flex min-h-16 items-center justify-between gap-3 rounded-[1.5rem] border border-black/10 bg-white px-5 py-4 text-[#141414] shadow-sm transition hover:border-black/20 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5245b0]"
+        >
+          <span className="text-lg font-black leading-tight">Try Fotor Agent</span>
+          <span aria-hidden="true" className="text-lg font-bold transition group-hover:translate-x-0.5">
+            ↗
+          </span>
+        </SmartLink>
+      )}
 
       <section className="linktree-enter linktree-enter-delay min-w-0 rounded-[1.5rem] border border-black/10 bg-[#202126] p-5 text-white shadow-sm sm:p-6">
         <div className="border-b border-white/15 pb-4">
